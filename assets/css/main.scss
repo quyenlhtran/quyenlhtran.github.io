@@ -97,28 +97,27 @@ html[data-theme="dark"] {
 }
 
 .compact-publications {
+  --publication-year-width: 4.5rem;
   margin-top: 0.55rem;
 
   h2.bibliography {
     float: right;
-    width: auto;
-    margin: 0 0 0 1rem;
+    clear: right;
+    box-sizing: border-box;
+    width: var(--publication-year-width);
+    margin: 0;
     padding-top: 0.9rem;
-    border-top: 0;
+    border-top: 1px solid var(--global-divider-color);
     font-size: 1.25rem;
     line-height: 1.25;
+    text-align: right;
   }
 
   ol.bibliography {
-    margin-bottom: 0;
+    display: flow-root;
+    margin: 0 var(--publication-year-width) 0 0;
     padding-top: 0.9rem;
     border-top: 1px solid var(--global-divider-color);
-
-    &::after {
-      display: block;
-      clear: both;
-      content: "";
-    }
   }
 
   ol.bibliography li {

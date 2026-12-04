@@ -19,7 +19,7 @@ nav_order: 2
 </section>
 
 <section class="research-output-section" aria-labelledby="manuscripts-label">
-  <div id="manuscripts-label" class="research-output-label">Manuscripts</div>
+  <div id="manuscripts-label" class="research-output-label">Manuscripts Under Review</div>
   <div class="publications compact-publications">
 
 {% bibliography --query @*[category=manuscript]* %}
