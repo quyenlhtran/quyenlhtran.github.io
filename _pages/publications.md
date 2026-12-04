@@ -13,7 +13,7 @@ nav_order: 2
   <div id="published-work-label" class="research-output-label">Publications</div>
   <div class="publications compact-publications">
 
-{% bibliography --query @article %}
+{% bibliography --query @*[category=publication]* %}
 
   </div>
 </section>

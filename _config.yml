@@ -7,8 +7,8 @@ first_name: Quyen
 middle_name:
 last_name: Tran
 contact_note:
-description: Quyen Tran is a Computer Science and Mathematics student at DePauw University
-  researching HCI, data visualization, AI in education, and mathematical reasoning.
+description: Quyen Tran researches human-computer interaction, visualization, AI in education,
+  and tools for understanding mathematical reasoning.
 footer_text: >
   Adapted from <a href="https://github.com/alshedivat/al-folio" target="_blank">al-folio</a> and customized by Quyen Tran.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.

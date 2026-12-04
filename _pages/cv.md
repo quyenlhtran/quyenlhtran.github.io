@@ -5,7 +5,7 @@ title: CV
 nav: true
 nav_order: 1
 description:
-last_updated: October 2026
+last_updated: December 2026
 ---
 
 <article class="cv-document">
@@ -19,9 +19,9 @@ last_updated: October 2026
     <h1>Quyen Tran</h1>
     <div class="cv-contact">
       <a href="{{ '/' | relative_url }}"><i class="fa-solid fa-globe" aria-hidden="true"></i> Personal Website</a>
-      <a href="https://github.com/quyenlhtran"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
       <a href="https://www.linkedin.com/in/quyenlhtran/"><i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
-      <a href="tel:+17657123395"><i class="fa-solid fa-phone" aria-hidden="true"></i> (765) 712-3395</a>
+      <a href="https://scholar.google.com/citations?user=LzE0tpEAAAAJ"><i class="ai ai-google-scholar" aria-hidden="true"></i> Google Scholar</a>
+      <a href="https://orcid.org/0009-0004-1910-4253"><i class="ai ai-orcid" aria-hidden="true"></i> ORCID</a>
       <a href="mailto:quyentran_2027@depauw.edu"><i class="fa-solid fa-envelope" aria-hidden="true"></i> quyentran_2027@depauw.edu</a>
     </div>
   </header>
@@ -54,10 +54,26 @@ last_updated: October 2026
 
   <section>
     <h2>Publications</h2>
-    <h3>Journal Articles</h3>
     <div class="cv-publication-list">
       <div class="cv-publication-entry">
-        <div class="cv-pub-code">J3</div>
+        <div class="cv-pub-code">P5</div>
+        <div>
+          <div class="cv-pub-title">Ghost: A Formal DSL for Secondary School Geometric Proof</div>
+          <div>Hwei-Shin Harriman, <strong>Quyen Tran</strong>, Sam Estep, Sally Lee, Dominik Moritz, and Joshua Sunshine. <em>Under review at PLDI 2027.</em></div>
+        </div>
+      </div>
+      <div class="cv-publication-entry">
+        <div class="cv-pub-code">P4</div>
+        <div>
+          <div class="cv-pub-title">CUMath: A Benchmark for Evaluating LLM Step-by-Step Reasoning in Undergraduate Mathematics</div>
+          <div><strong>Quyen Tran</strong>, Hieu Tran, Sutthirut Charoenphon, and Brian T. Howard. <em>arXiv preprint arXiv:2612.02761</em>, 2026.</div>
+          <div class="cv-pub-links">
+            <a href="https://arxiv.org/abs/2612.02761"><i class="ai ai-arxiv" aria-hidden="true"></i> Paper</a>
+          </div>
+        </div>
+      </div>
+      <div class="cv-publication-entry">
+        <div class="cv-pub-code">P3</div>
         <div>
           <div class="cv-pub-title">Ranking Events Based on a Random Sample</div>
           <div><strong>Quyen Tran</strong> and Jyotirmoy Sarkar. <em>Resonance—Journal of Science Education</em>, Classroom Section, 2026.</div>
@@ -67,7 +83,7 @@ last_updated: October 2026
         </div>
       </div>
       <div class="cv-publication-entry">
-        <div class="cv-pub-code">J2</div>
+        <div class="cv-pub-code">P2</div>
         <div>
           <div class="cv-pub-title">Predicting Outcomes of Random Phenomena</div>
           <div>Jyotirmoy Sarkar and <strong>Quyen Tran</strong>. <em>International Journal of Mathematics, Statistics and Operations Research</em>, 5(2), 2025, pp. 287–302.</div>
@@ -77,29 +93,13 @@ last_updated: October 2026
         </div>
       </div>
       <div class="cv-publication-entry">
-        <div class="cv-pub-code">J1</div>
+        <div class="cv-pub-code">P1</div>
         <div>
           <div class="cv-pub-title">Optimizing Transport Predictive Modeling with Simulation-Based Statistical Inference</div>
           <div><strong>Quyen Tran</strong> and Mamunur Rashid. <em>International Journal of Statistical Sciences</em>, 24(20), Dec. 2024, pp. 163–179.</div>
           <div class="cv-pub-links">
             <a href="https://banglajol.info/index.php/ijss/article/view/78222"><i class="fa-regular fa-file-lines" aria-hidden="true"></i> Paper</a>
             <a href="{{ '/assets/pdf/transport-mathfest-poster.pdf' | relative_url }}"><i class="fa-regular fa-file-pdf" aria-hidden="true"></i> Poster</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <h2>Preprints &amp; Manuscripts</h2>
-    <div class="cv-publication-list">
-      <div class="cv-publication-entry">
-        <div class="cv-pub-code">P1</div>
-        <div>
-          <div class="cv-pub-title">CUMath: A Benchmark for Evaluating LLM Step-by-Step Reasoning in Undergraduate Mathematics</div>
-          <div><strong>Quyen Tran</strong>, Hieu Tran, Sutthirut Charoenphon, and Brian T. Howard. <em>Preprint</em>, 2026.</div>
-          <div class="cv-pub-links">
-            <a href="{{ '/assets/pdf/cumath.pdf' | relative_url }}"><i class="fa-regular fa-file-pdf" aria-hidden="true"></i> PDF</a>
           </div>
         </div>
       </div>
@@ -181,14 +181,34 @@ last_updated: October 2026
   <section>
     <h2>Research Experience</h2>
     <div class="cv-dated-entry">
+      <div class="cv-date">Jan 2027 to<br>Jul 2027</div>
+      <div>
+        <div class="cv-entry-heading"><strong>Incoming Research Assistant</strong><span><strong>Carnegie Mellon University</strong></span></div>
+        <div class="cv-entry-subtitle"><em>Software and Societal Systems Department</em></div>
+        <div class="cv-advisors">Advisor: <a href="https://www.cs.cmu.edu/~jssunshi/">Dr. Joshua Sunshine</a></div>
+        <ul>
+          <li>Conduct full-time research on ENDER and expand its open-source ecosystem.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="cv-dated-entry">
       <div class="cv-date">May 2026 to<br>Present</div>
       <div>
         <div class="cv-entry-heading"><strong>Research Intern (REUSE Program)</strong><span><strong>Carnegie Mellon University</strong></span></div>
         <div class="cv-entry-subtitle"><em>Software and Societal Systems Department</em></div>
+        <div class="cv-research-project">
+          <strong>Project: Automating Geometric Proof</strong> <a href="{{ '/assets/pdf/ender-reuse-poster.pdf' | relative_url }}">[Poster]</a>
+        </div>
         <div class="cv-advisors">
           Mentors: <a href="https://hwei-shin.com/">Hwei-Shin Harriman</a>, <a href="https://www.domoritz.de/">Dr. Dominik Moritz</a>, and
           <a href="https://www.cs.cmu.edu/~jssunshi/">Dr. Joshua Sunshine</a>
         </div>
+        <ul>
+          <li>Work on <a href="https://hwei-shin.com/ender">ENDER</a>, an interactive system that visualizes high-school geometry proof states and dependencies to support proof understanding and error identification.</li>
+          <li>Developed a pipeline that converted over 90% of selected textbook geometry proofs from images and PDFs into ENDER’s formal syntax.</li>
+          <li>Designed constraint-aware proof mutation methods using theorem-relation and geometric-object graphs, generating 696 synthetic incorrect proofs and identifying 11 proof-checker bugs.</li>
+          <li>Formalized ENDER’s proof language and correctness in Rocq; the resulting paper is under review at PLDI 2027.</li>
+        </ul>
       </div>
     </div>
     <div class="cv-dated-entry">
@@ -200,16 +220,24 @@ last_updated: October 2026
           Mentors: <a href="https://davidanugraha.github.io/">David Anugraha</a> (MSCS @ Stanford) and
           <a href="https://gentawinata.com/">Dr. Genta Winata</a> (Scientist @ Capital One)
         </div>
+        <ul>
+          <li>Develop reasoning-based LLM routing strategies for selecting the most suitable model per query, with a focus on routing performance and failure cases.</li>
+          <li>Evaluate routing across 20 LLMs on 15 mathematics, coding, and knowledge benchmarks using LLMROUTERBENCH.</li>
+        </ul>
       </div>
     </div>
     <div class="cv-dated-entry">
       <div class="cv-date">Sep 2025 to<br>Dec 2025</div>
       <div>
-        <div class="cv-entry-heading"><strong>Student Researcher</strong><span><strong>Budapest Semesters in Mathematics</strong></span></div>
-        <div class="cv-entry-subtitle"><em>Mechanistic Interpretability Research Group (TDK Program)</em></div>
+        <div class="cv-entry-heading"><strong>Student Researcher</strong><span><strong>Budapest Semester in Mathematics</strong></span></div>
+        <div class="cv-entry-subtitle"><em>Project: Mechanistic Interpretability &amp; Simple Game</em></div>
         <div class="cv-advisors">
           Advisor: <a href="https://www.renyi.hu/munkatarsak/zsamboki-pal">Dr. Pál Zsámboki</a> (HUN-REN Rényi Institute, AI Group)
         </div>
+        <ul>
+          <li>Conducted experiments on SGD-trained single-layer transformers for structured <em>(n, k)</em> tic-tac-toe across varying embedding and key dimensions.</li>
+          <li>Created visualizations of learned embedding geometry, attention patterns, and failure modes, comparing gradient-learned models with theoretically constructed solutions.</li>
+        </ul>
       </div>
     </div>
     <div class="cv-dated-entry">
@@ -217,16 +245,25 @@ last_updated: October 2026
       <div>
         <div class="cv-entry-heading"><strong>Undergraduate Researcher</strong><span><strong>DePauw University</strong></span></div>
         <div class="cv-entry-subtitle"><em>Departments of Computer Science and Mathematical Sciences</em></div>
-    <div class="cv-research-project"><strong>Project 2: Evaluating LLM Step-by-Step Reasoning in Undergraduate Mathematics</strong> <a href="{{ '/publications/#tran-cumath' | relative_url }}">[Manuscript]</a></div>
+        <div class="cv-research-project"><strong>Project: Evaluating LLM Step-by-Step Reasoning in Undergraduate Mathematics</strong> <a href="{{ '/publications/#tran-cumath' | relative_url }}">[Preprint]</a></div>
         <div class="cv-advisors">
           Advisors: <a href="https://scholar.google.com/citations?user=5V6M-kEAAAAJ&amp;hl=en">Hieu Tran</a> (CS PhD @ Purdue),
           <a href="https://scholar.google.com/citations?user=7np2MZYAAAAJ&amp;hl=en&amp;oi=ao">Dr. Sutthirut Charoenphon</a>, and
           <a href="https://scholar.google.com/citations?user=X1AA8HQAAAAJ&amp;hl=en">Dr. Brian Howard</a>
         </div>
-    <div class="cv-research-project"><strong>Project 1: Optimizing Transport Predictive Modeling with Simulation-Based Statistical Inference</strong> <a href="{{ '/publications/#tran2024optimizing' | relative_url }}">[Publication]</a></div>
+        <ul>
+          <li>Conducted an IRB-approved campus-wide study of undergraduate students’ use of and trust in generative AI for coursework.</li>
+          <li>Developed CUMath, a human-annotated benchmark of 2,100 undergraduate math problems with expert-written step-by-step solutions, and evaluated 15 LLMs across four prompting strategies.</li>
+          <li>Built automated and LLM-as-a-judge evaluation pipelines using mathematical reasoning metrics, MathBERT representations, and Wolfram Alpha verification.</li>
+        </ul>
+        <div class="cv-research-project"><strong>Project: Optimizing Transport Predictive Modeling with Simulation-Based Statistical Inference</strong> <a href="{{ '/publications/#tran2024optimizing' | relative_url }}">[Publication]</a></div>
         <div class="cv-advisors">
           Advisor: <a href="https://www.depauw.edu/directories/detail/1840493810412/">Dr. Mamunur Rashid</a>
         </div>
+        <ul>
+          <li>Investigated simulation-based inference methods for transportation prediction models, applying ABC–MCMC and Synthetic Likelihood to train GBM models under limited-data settings.</li>
+          <li>Evaluated predictive performance across simulated and observed transportation data, achieving prediction errors below 10%.</li>
+        </ul>
       </div>
     </div>
   </section>
